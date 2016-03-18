@@ -24,3 +24,5 @@
 但WebP是一种有损压缩。相较编码JPEG文件，编码同样质量的WebP文件需要占用更多的计算资源。
 
 12. 网络中的代理http://baike.baidu.com/link?url=IFIDxKe_OkQIbMC09HrxrGxe5L0hnD3sb4anKRI5wz3SYNnjX3FWbZRxJiS0xNvizh765Wp-sslzHPiXiuUKztNsUpnP0XxPD0JfSUeseEe
+
+13. AFN 关于Accept-Encoding: gzip // 客户端支持的数据压缩格式  已经设置好了，无须设置
